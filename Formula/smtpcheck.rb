@@ -5,23 +5,23 @@ class Smtpcheck < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ehloguild/smtpcheck/releases/download/v0.2.0/smtpcheck_0.2.0_darwin_arm64.tar.gz"
-      sha256 "63074284ac8fa91a7db1b07d26ddc964cba9c04645e919da7ba0e43b51b4c8ea"
+      url "https://github.com/ehloguild/smtpcheck/releases/download/v0.3.0/smtpcheck_0.3.0_darwin_arm64.tar.gz"
+      sha256 "979321c422ddda340c940f348e298f9e05122261cf9854f1fc599df619e1b483"
     end
     on_intel do
-      url "https://github.com/ehloguild/smtpcheck/releases/download/v0.2.0/smtpcheck_0.2.0_darwin_amd64.tar.gz"
-      sha256 "f34339093cd2fdb893268ff1e12f36e877a2b2a7cdd1223ec1b278484bb6811c"
+      url "https://github.com/ehloguild/smtpcheck/releases/download/v0.3.0/smtpcheck_0.3.0_darwin_amd64.tar.gz"
+      sha256 "9eedc4ddd0d44e786bc5f228869db47e6de1387e02d7d0cf3cba81c6a6d51c3e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ehloguild/smtpcheck/releases/download/v0.2.0/smtpcheck_0.2.0_linux_arm64.tar.gz"
-      sha256 "2ec83fb7cdcae277a682ec71c9b9ec779b048501934e77fa5dec34fe9ea13a8b"
+      url "https://github.com/ehloguild/smtpcheck/releases/download/v0.3.0/smtpcheck_0.3.0_linux_arm64.tar.gz"
+      sha256 "b5c2bc15b4244b3b1754c91601bdc4aa7b79d13b411d657c0f2457915c21c2f9"
     end
     on_intel do
-      url "https://github.com/ehloguild/smtpcheck/releases/download/v0.2.0/smtpcheck_0.2.0_linux_amd64.tar.gz"
-      sha256 "6a32801898daa15bad172326063b313a132c3c42257efe75bd82090760e16153"
+      url "https://github.com/ehloguild/smtpcheck/releases/download/v0.3.0/smtpcheck_0.3.0_linux_amd64.tar.gz"
+      sha256 "5bb57ba4440ab48cdd1bb22fc2d9bbb4d4f0c87ad93322c391d9e9fefc5762be"
     end
   end
 
