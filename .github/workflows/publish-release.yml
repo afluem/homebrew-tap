@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: Release tag of ehloguild/smtpcheck, such as v0.6.0
+        description: Release tag of afluem/smtpcheck, such as v0.6.0
         required: true
       reviewer:
         description: GitHub user asked to review the pull request
@@ -42,14 +42,14 @@ jobs:
         run: |
           set -euo pipefail
           ver="${VERSION#v}"
-          gh release download "$VERSION" --repo ehloguild/smtpcheck --dir "$RUNNER_TEMP/release" \
+          gh release download "$VERSION" --repo afluem/smtpcheck --dir "$RUNNER_TEMP/release" \
             --pattern checksums.txt \
             --pattern "smtpcheck_${ver}_darwin_*.tar.gz" \
             --pattern "smtpcheck_${ver}_linux_*.tar.gz"
           cd "$RUNNER_TEMP/release"
           for archive in smtpcheck_*.tar.gz; do
-            gh attestation verify "$archive" --repo ehloguild/smtpcheck \
-              --signer-workflow ehloguild/smtpcheck/.github/workflows/release.yml
+            gh attestation verify "$archive" --repo afluem/smtpcheck \
+              --signer-workflow afluem/smtpcheck/.github/workflows/release.yml
           done
           sha256sum --check --ignore-missing --strict checksums.txt
 
@@ -84,10 +84,10 @@ jobs:
 
       - name: Check and install the formula
         run: |
-          brew trust --tap ehloguild/tap
+          brew trust --tap afluem/tap
           brew test-bot --only-tap-syntax
-          brew install --formula ehloguild/tap/smtpcheck
-          brew test ehloguild/tap/smtpcheck
+          brew install --formula afluem/tap/smtpcheck
+          brew test afluem/tap/smtpcheck
 
       - name: Open the pull request
         env:
@@ -108,5 +108,5 @@ jobs:
           git push origin "$branch"
           gh pr create --base main --head "$branch" \
             --title "smtpcheck $VERSION" \
-            --body "Updates the smtpcheck formula to [$VERSION](https://github.com/ehloguild/smtpcheck/releases/tag/$VERSION). Every archive passed \`gh attestation verify\` against the smtpcheck release workflow, and the formula passed \`brew test-bot --only-tap-syntax\`, \`brew install\` and \`brew test\` on Linux." \
+            --body "Updates the smtpcheck formula to [$VERSION](https://github.com/afluem/smtpcheck/releases/tag/$VERSION). Every archive passed \`gh attestation verify\` against the smtpcheck release workflow, and the formula passed \`brew test-bot --only-tap-syntax\`, \`brew install\` and \`brew test\` on Linux." \
             ${REVIEWER:+--reviewer "$REVIEWER"}

@@ -1,24 +1,24 @@
-<img alt="EHLO Guild" src="https://raw.githubusercontent.com/ehloguild/smtpcheck/main/docs/static/images/logo.svg" width="48" height="48">
+<img alt="Afluem" src="https://raw.githubusercontent.com/afluem/design-system/main/packages/brand/assets/mark.svg" width="48" height="48">
 
-# EHLO Guild Homebrew tap
+# Afluem Homebrew tap
 
-Homebrew formulae for the command-line tools of [EHLO Guild](https://github.com/ehloguild).
+Homebrew formulae for the command-line tools of [Afluem](https://github.com/afluem).
 
 ## Install
 
 ```sh
-brew install ehloguild/tap/smtpcheck
+brew install afluem/tap/smtpcheck
 ```
 
 Installing by the full name taps this repository and trusts only that formula. `brew upgrade` keeps it current.
 
 | Formula     | Tool                                                                                              |
 | ----------- | ------------------------------------------------------------------------------------------------- |
-| `smtpcheck` | [smtpcheck](https://github.com/ehloguild/smtpcheck) inspects an SMTP server without sending mail |
+| `smtpcheck` | [smtpcheck](https://github.com/afluem/smtpcheck) inspects an SMTP server without sending mail    |
 
 ## How a release gets here
 
-1. Publishing a release of the tool runs its `homebrew.yml`, which starts `publish-release.yml` here through the EHLO Guild release GitHub App, whose only permission on this repository is to run workflows.
+1. Publishing a release of the tool runs its `homebrew.yml`, which starts `publish-release.yml` here through the `ehloguild-release` GitHub App, whose only permission on this repository is to run workflows.
 2. `publish-release.yml` downloads the archives, checks each with `gh attestation verify` against the tool's release workflow and against `checksums.txt`, renders `Formula/<tool>.rb` from its template, runs `brew test-bot --only-tap-syntax`, `brew install` and `brew test`, and opens a pull request asking the person who released for review.
 3. Merging that pull request publishes the version. `tests.yml` then installs and tests every formula on macOS and Linux.
 
