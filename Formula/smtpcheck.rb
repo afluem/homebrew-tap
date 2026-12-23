@@ -5,23 +5,23 @@ class Smtpcheck < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/afluem/smtpcheck/releases/download/v0.4.1/smtpcheck_0.4.1_darwin_arm64.tar.gz"
-      sha256 "f16b3e6dd9310cbed3adf6059a92c41268e8930a437fff2e6e0a74543d3e6e1c"
+      url "https://github.com/afluem/smtpcheck/releases/download/v0.5.0/smtpcheck_0.5.0_darwin_arm64.tar.gz"
+      sha256 "f23685cd5b0f847c9b695da3782b9fc16f1e9e7b1a3e29885514552a578d67ab"
     end
     on_intel do
-      url "https://github.com/afluem/smtpcheck/releases/download/v0.4.1/smtpcheck_0.4.1_darwin_amd64.tar.gz"
-      sha256 "4307a42176baad46c3ac93dc8da34bb5e81e37a80cf016dc017ce5e449700a8c"
+      url "https://github.com/afluem/smtpcheck/releases/download/v0.5.0/smtpcheck_0.5.0_darwin_amd64.tar.gz"
+      sha256 "6c1608a6bc783d663f5a319fee29e260078f3f57d1805bfd76a58ff12934fd7f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/afluem/smtpcheck/releases/download/v0.4.1/smtpcheck_0.4.1_linux_arm64.tar.gz"
-      sha256 "1ccc3416b4c8f6a08f16dab45118f526fbf00e19bce97fbd8a4640aa8a7cf68c"
+      url "https://github.com/afluem/smtpcheck/releases/download/v0.5.0/smtpcheck_0.5.0_linux_arm64.tar.gz"
+      sha256 "fc0c3d066bd3e9b77bb3624b11de3cadb685783dc286ee00a44c984cb78eee54"
     end
     on_intel do
-      url "https://github.com/afluem/smtpcheck/releases/download/v0.4.1/smtpcheck_0.4.1_linux_amd64.tar.gz"
-      sha256 "6c4c347bce7a5ebb87e88e8d73f41d035f18bbbd0871ba524762b5e4c4ac859c"
+      url "https://github.com/afluem/smtpcheck/releases/download/v0.5.0/smtpcheck_0.5.0_linux_amd64.tar.gz"
+      sha256 "6b2b1192a391c11c0594df413aadf6389f3e337780738201f8a6dcec2e676da4"
     end
   end
 
